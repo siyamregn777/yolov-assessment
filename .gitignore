@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+ENV/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (optional – uncomment if too large)
+# *.pt
+# *.onnx
+
+# Output files
+*.jpg
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
